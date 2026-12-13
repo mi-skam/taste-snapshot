@@ -135,7 +135,7 @@ taste_tools() {
 
 # Do not run even the candidate's plan until the operator supplies a trusted digest.
 taste_update() {
-  local url=https://raw.githubusercontent.com/mi-skam/taste-snapshot/main/taste.sh
+  local url=https://git.miskam.xyz/mxm/taste-snapshot/raw/branch/main/taste.sh
   local latest=$work/latest sha
   if [[ $# != 0 ]]; then
     [[ $# == 2 && $1 == apply && $2 =~ ^[0-9a-f]{64}$ ]] || fail 'usage: taste update [apply SHA256]'
